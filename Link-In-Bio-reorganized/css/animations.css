@@ -1,0 +1,11 @@
+@property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
+
+@keyframes spin{to{--a:360deg}}
+
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(46,230,107,0)}100%{box-shadow:0 0 0 0 rgba(46,230,107,0)}}
+
+@keyframes egg{15%,75%{opacity:1;transform:translate(-50%,-26px)}100%{opacity:0;transform:translate(-50%,-34px)}}
+
+.in{animation:in .6s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*70ms)}
+
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
