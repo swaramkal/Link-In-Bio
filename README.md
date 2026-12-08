@@ -29,5 +29,5 @@ Repo > Settings > Pages > Source: Deploy from a branch > Branch: `main`, folder 
 The site goes live in 1-2 minutes at the URL above.
 
 ## Test checklist
-All six links, Copy Link, Save Contact (.vcf), Share Card, QR Pass (scan it with another phone),
+All six links, Copy Link, Share Card, QR Pass (scan it with another phone),
 Instagram in-app banner (open the link from your Instagram bio), Back button closing the QR pass.
